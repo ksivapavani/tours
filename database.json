@@ -1,0 +1,117 @@
+{
+  "tourpackages": [
+    {
+      "title": "European Highlights",
+      "duration": "10 Days",
+      "description": "Explore France, Switzerland, and Italy in a single trip full of culture and beauty.",
+      "category": "Europe",
+      "id": "9d61"
+    },
+    {
+      "title": "Dubai Luxury Escape",
+      "duration": "5 Days",
+      "description": "Experience the glitz and glam of Dubai with city tours, desert safaris, and skyscraper views.",
+      "category": "Middle East",
+      "id": "6cec"
+    },
+    {
+      "title": "Himalayan Adventure",
+      "duration": "7 Days",
+      "description": "Trek through the Himalayas, visit monasteries, and witness breathtaking mountain views.",
+      "category": "India",
+      "id": "3fa4"
+    },
+    {
+      "title": "Bali Beach Retreat",
+      "duration": "6 Days",
+      "description": "Relax on stunning beaches, visit temples, and enjoy tropical paradise in Bali.",
+      "category": "Asia",
+      "id": "c77a"
+    },
+    {
+      "title": "Dubai Luxury Escape",
+      "duration": "5 Days",
+      "description": "Experience the glitz and glam of Dubai with city tours, desert safaris, and skyscraper views.",
+      "category": "Middle East",
+      "id": "350d"
+    },
+    {
+      "title": "Himalayan Adventure",
+      "duration": "7 Days",
+      "description": "Trek through the Himalayas, visit monasteries, and witness breathtaking mountain views.",
+      "category": "India",
+      "id": "e06f"
+    },
+    {
+      "title": "Bali Beach Retreat",
+      "duration": "6 Days",
+      "description": "Relax on stunning beaches, visit temples, and enjoy tropical paradise in Bali.",
+      "category": "Asia",
+      "id": "cfc4"
+    },
+    {
+      "id": "3cab",
+      "title": "channels",
+      "duration": "18 days",
+      "category": "dish",
+      "description": "start"
+    }
+  ],
+  "services": [
+    {
+      "title": "City towers",
+      "description": "Guided tours around the city's most iconic landmarks and hidden gems.",
+      "category": "Sight View",
+      "id": "76cc"
+    },
+    {
+      "title": "Adventure Trips",
+      "description": "Exciting outdoor adventures including hiking, rafting, and zip-lining.",
+      "category": "Adventure",
+      "id": "e2cd"
+    },
+    {
+      "title": "Airport Transfers",
+      "description": "Reliable pick-up and drop-off services to and from the airport.",
+      "category": "Transportation",
+      "id": "a57a"
+    },
+    {
+      "title": "Hotel Booking",
+      "description": "Comfortable and affordable accommodation options with easy booking.",
+      "category": "Accommodation",
+      "id": "660b"
+    },
+    {
+      "title": "Cruise Packages",
+      "description": "Luxurious cruise trips with meals, entertainment, and scenic views.",
+      "category": "Luxury Travel",
+      "id": "b16c"
+    },
+    {
+      "title": "Cultural Experiences",
+      "description": "Explore local traditions, cuisines, and festivals with expert guides.",
+      "category": "Cultural",
+      "id": "ef1a"
+    },
+    {
+      "title": "Custom Itineraries",
+      "description": "Tailor-made travel plans to suit your preferences and schedule.",
+      "category": "Personalized Services",
+      "id": "aa96"
+    },
+    {
+      "id": "1381",
+      "title": "hao",
+      "category": "haooo",
+      "description": "haoooo"
+    },
+    {
+      "id": "44e9",
+      "title": "hello",
+      "category": "haooo",
+      "description": "reconnected"
+    }
+  ],
+  "enquires": []
+}
